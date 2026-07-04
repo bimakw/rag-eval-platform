@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 
 # Load env
 GROQ_KEY = os.environ.get("GROQ_API_KEY") or (
-    Path.home() / "Code" / "job-hunt-2026" / ".env"
+    Path.home() / ".env"
 ).read_text().split("GROQ_API_KEY=")[1].split("\n")[0]
 os.environ["GROQ_API_KEY"] = GROQ_KEY
 

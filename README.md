@@ -33,7 +33,7 @@ Evaluate RAG pipeline quality on Kubernetes + Terraform documentation.
 pip install -r requirements.txt
 
 # Set Groq API key
-export GROQ_API_KEY=$(grep GROQ_API_KEY ~/Code/job-hunt-2026/.env | cut -d= -f2)
+export GROQ_API_KEY=$(grep GROQ_API_KEY ~/.env | cut -d= -f2)
 
 # Run server
 python server.py

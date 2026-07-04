@@ -12,7 +12,7 @@ import db, schemas, embedder, retriever, evaluator
 from evaluator import GROQ_API_KEY
 
 # Load env
-GROQ_KEY = os.environ.get("GROQ_API_KEY") or (Path.home() / "Code" / "job-hunt-2026" / ".env").read_text().split("GROQ_API_KEY=")[1].split("\n")[0]
+GROQ_KEY = os.environ.get("GROQ_API_KEY") or (Path.home() / ".env").read_text().split("GROQ_API_KEY=")[1].split("\n")[0]
 os.environ["GROQ_API_KEY"] = GROQ_KEY
 
 app = FastAPI(title="RAG Eval Platform", version="1.0.0")
